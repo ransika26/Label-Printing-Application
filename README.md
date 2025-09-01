@@ -1,4 +1,4 @@
-Label Printer App
+Label Printing Application
 
 Overview
 
